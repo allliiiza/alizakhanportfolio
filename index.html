@@ -184,6 +184,26 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.85rem}
 
   <article class="project">
     <div>
+      <h3>Idle</h3>
+      <p class="sub">A mobile app, in development, that helps people turn a plan into a small-group meetup.</p>
+      <ul class="stack"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>Jest</li></ul>
+      <p class="note">Work in progress and not released yet. This is the startup idea I&rsquo;m building right now.</p>
+    </div>
+    <div class="body">
+      <p>Idle is my current project: a phone app for doing more things in real life with other people. I&rsquo;m designing it from the ground up, from the product vision and brand to every screen, and building it with an AI coding agent under my direction. I write the briefs, review every change, and decide what ships.</p>
+      <ul>
+        <li><strong>Accounts and profiles:</strong> email sign-in that stays signed in, with a public profile (first name, a line about you, interests) kept separate from private details like birthday and preferences.</li>
+        <li><strong>Plans:</strong> a seven-step flow to create a plan (what, when, where, who, who can see it, vibe), plus editing and cancelling with a confirmation step.</li>
+        <li><strong>Discover:</strong> search by distance from a neighborhood, time window, group size, and category, with a short &ldquo;why this plan&rdquo; reason on each result.</li>
+        <li><strong>Privacy in the database:</strong> Supabase PostgreSQL with row-level security. Exact spots are visible only to the host, starting points are rounded before distances are computed, and the server enforces rules like no plans in the past and a daily limit per host.</li>
+        <li><strong>Testing:</strong> 72 app tests with Jest and React Native Testing Library, 42 database checks against real Postgres with PostGIS, and strict TypeScript and linting on every change.</li>
+        <li><strong>Next:</strong> requests to join with host approval, invitations, plan chat, and block and report tools.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="project">
+    <div>
       <h3>crumbz</h3>
       <p class="sub">A day planner and food passport for a very long list of saved food spots.</p>
       <ul class="stack"><li>JavaScript</li><li>HTML / CSS</li><li>Python</li><li>localStorage</li><li>GitHub Pages</li></ul>
